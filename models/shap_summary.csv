@@ -1,0 +1,81 @@
+feature,mean_abs_shap
+debt_to_income_ratio,0.5190597239099455
+employment_type_Salaried,0.21216027961885564
+missingindicator_inflow_to_outflow_ratio,0.21129027518588225
+applicant_monthly_income,0.1981907244174877
+annual_income,0.19754243043611597
+interest_rate,0.14147851743955572
+loan_to_income,0.1136953625144723
+collateral_flag,0.10579343877574131
+education_Post Graduate,0.10385690185065928
+loan_type_Auto,0.09143415822530403
+loan_type_Personal,0.09064984919917406
+years_at_residence,0.0802031393386829
+loan_purpose_New Car,0.06654033698551651
+employment_type_Self-Employed,0.06469271242055101
+requested_amount,0.06396601149552761
+txn_count,0.05082612673001105
+state_Madhya Pradesh,0.04721920714158993
+avg_balance,0.04585185173568315
+loan_purpose_Working Capital,0.044968555174623566
+tenure_years,0.04309007568274381
+education_Graduate,0.041314492820058384
+state_Tamil Nadu,0.03935337902041221
+residence_type_Family Owned,0.03810602527004985
+loan_type_Home,0.036600289276703876
+state_Delhi,0.03503525620420803
+missingindicator_emi_outflow,0.03186703728466802
+missingindicator_total_outflow,0.03186703728466802
+missingindicator_net_cash_flow,0.03186703728466802
+missingindicator_txn_count,0.03186703728466802
+missingindicator_total_inflow,0.03186703728466802
+missingindicator_avg_balance,0.03186703728466802
+loan_purpose_Balance Transfer,0.031409212077188546
+age,0.031034297038496365
+loan_term_months,0.03082919068703561
+loan_type_Education,0.030230466661185857
+residence_type_Rented,0.028689922896673263
+total_inflow,0.027855964897530127
+employment_type_Retired,0.02772462549554677
+loan_purpose_Debt Consolidation,0.027285824321409424
+state_Rajasthan,0.02715114831811691
+state_West Bengal,0.025744706927402303
+net_cash_flow,0.025482034098170413
+state_Telangana,0.023463216918461587
+state_Uttar Pradesh,0.020895520298970863
+loan_purpose_Home Renovation,0.02080146721492172
+dependents,0.02044836540245959
+loan_purpose_Used Car,0.019131007851400695
+existing_emi,0.01894396195980765
+residence_type_Mortgaged,0.01827449292636446
+loan_purpose_Travel,0.017013479150635516
+state_Haryana,0.01671372527319525
+state_Maharashtra,0.016674711985521416
+loan_purpose_Two Wheeler,0.016230813161060658
+state_Karnataka,0.014490864234788781
+loan_purpose_Equipment Purchase,0.012737161958272724
+inflow_to_outflow_ratio,0.012501594426025603
+state_Chandigarh,0.01100605950956637
+loan_purpose_Home Purchase,0.010693453195815116
+employment_type_Unemployed,0.01007731768119163
+loan_purpose_Plot Purchase,0.01005975737730417
+education_Professional Degree,0.009995150322084142
+emi_outflow,0.009989444595154284
+loan_purpose_Gold Loan,0.009518764917270231
+loan_type_Gold,0.009518764917270231
+residence_type_Owned,0.009473218874539146
+total_outflow,0.009400949800904413
+education_Diploma,0.00927723817846792
+employment_type_Business Owner,0.009121147829943737
+loan_purpose_Higher Studies India,0.00896099561381473
+state_Kerala,0.008947230613450298
+loan_purpose_Wedding,0.008813085243913419
+loan_purpose_Skill Certification,0.008505516114475767
+loan_purpose_Business Expansion,0.008048679935772737
+loan_purpose_Medical Emergency,0.007604625305824263
+education_High School,0.0070770211101633665
+state_Gujarat,0.00571350145031979
+loan_type_Business,0.004807477725684429
+loan_purpose_Home Construction,0.0038057572629520576
+loan_purpose_Study Abroad,0.0032952086106510362
+credit_data_available,0.0

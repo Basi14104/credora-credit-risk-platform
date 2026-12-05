@@ -1,0 +1,212 @@
+{
+  "champion": "logistic_regression",
+  "selection_rule": "highest training-only five-fold CV ROC-AUC, recall tie-break; held-out test not used for selection",
+  "random_state": 42,
+  "observed_rows": 3403,
+  "default_rate": 0.2342051131354687,
+  "split": {
+    "test_size": 0.2,
+    "stratified": true,
+    "train_customers": 1991,
+    "test_customers": 612,
+    "customer_overlap": 294,
+    "customer_overlap_note": "Application-level stratification was required by the PRD; repeated customers are measured explicitly because static customer attributes can cross partitions."
+  },
+  "cross_validation": {
+    "folds": 5,
+    "stratified": true
+  },
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.6505139500734214,
+      "precision": 0.35424354243542433,
+      "recall": 0.6037735849056604,
+      "f1": 0.44651162790697674,
+      "roc_auc": 0.6771608954432637,
+      "confusion_matrix": [
+        [
+          347,
+          175
+        ],
+        [
+          63,
+          96
+        ]
+      ],
+      "cv_roc_auc_mean": 0.7059940126147114,
+      "cv_roc_auc_std": 0.018995397260539816
+    },
+    "decision_tree": {
+      "accuracy": 0.671071953010279,
+      "precision": 0.3515981735159817,
+      "recall": 0.48427672955974843,
+      "f1": 0.4074074074074074,
+      "roc_auc": 0.6446781850165065,
+      "confusion_matrix": [
+        [
+          380,
+          142
+        ],
+        [
+          82,
+          77
+        ]
+      ],
+      "cv_roc_auc_mean": 0.6564957564630458,
+      "cv_roc_auc_std": 0.014175098076378238
+    },
+    "random_forest": {
+      "accuracy": 0.71071953010279,
+      "precision": 0.4020618556701031,
+      "recall": 0.49056603773584906,
+      "f1": 0.44192634560906513,
+      "roc_auc": 0.6608713462975011,
+      "confusion_matrix": [
+        [
+          406,
+          116
+        ],
+        [
+          81,
+          78
+        ]
+      ],
+      "cv_roc_auc_mean": 0.702635476321396,
+      "cv_roc_auc_std": 0.01077379363055559
+    },
+    "xgboost": {
+      "accuracy": 0.7591776798825257,
+      "precision": 0.45454545454545453,
+      "recall": 0.15723270440251572,
+      "f1": 0.2336448598130841,
+      "roc_auc": 0.6584977951275934,
+      "confusion_matrix": [
+        [
+          492,
+          30
+        ],
+        [
+          134,
+          25
+        ]
+      ],
+      "cv_roc_auc_mean": 0.6953201191129168,
+      "cv_roc_auc_std": 0.009241992651101386
+    }
+  },
+  "temporal_validation": {
+    "cutoff": "2024-01-20",
+    "train_rows": 2722,
+    "test_rows": 681,
+    "metrics": {
+      "logistic_regression": {
+        "accuracy": 0.4566813509544787,
+        "precision": 0.21657754010695188,
+        "recall": 0.5126582278481012,
+        "f1": 0.30451127819548873,
+        "roc_auc": 0.4743689038410339,
+        "confusion_matrix": [
+          [
+            230,
+            293
+          ],
+          [
+            77,
+            81
+          ]
+        ]
+      },
+      "decision_tree": {
+        "accuracy": 0.6754772393538914,
+        "precision": 0.3548387096774194,
+        "recall": 0.4873417721518987,
+        "f1": 0.4106666666666667,
+        "roc_auc": 0.662372631120362,
+        "confusion_matrix": [
+          [
+            383,
+            140
+          ],
+          [
+            81,
+            77
+          ]
+        ]
+      },
+      "random_forest": {
+        "accuracy": 0.737151248164464,
+        "precision": 0.425531914893617,
+        "recall": 0.379746835443038,
+        "f1": 0.4013377926421405,
+        "roc_auc": 0.6841735847229955,
+        "confusion_matrix": [
+          [
+            442,
+            81
+          ],
+          [
+            98,
+            60
+          ]
+        ]
+      },
+      "xgboost": {
+        "accuracy": 0.7591776798825257,
+        "precision": 0.4482758620689655,
+        "recall": 0.16455696202531644,
+        "f1": 0.24074074074074073,
+        "roc_auc": 0.6767795338480529,
+        "confusion_matrix": [
+          [
+            491,
+            32
+          ],
+          [
+            132,
+            26
+          ]
+        ]
+      }
+    }
+  },
+  "source_temporal_note": "Bureau snapshot excluded for applications before its as_of_date; transactions are cut off at application_date.",
+  "feature_policy": {
+    "model_numeric_features": [
+      "age",
+      "dependents",
+      "years_at_residence",
+      "annual_income",
+      "tenure_years",
+      "requested_amount",
+      "loan_term_months",
+      "interest_rate",
+      "applicant_monthly_income",
+      "existing_emi",
+      "debt_to_income_ratio",
+      "collateral_flag",
+      "loan_to_income",
+      "total_inflow",
+      "total_outflow",
+      "net_cash_flow",
+      "emi_outflow",
+      "avg_balance",
+      "txn_count",
+      "inflow_to_outflow_ratio",
+      "credit_data_available"
+    ],
+    "unavailable_features_excluded": [
+      "bankruptcies",
+      "credit_score",
+      "credit_utilization_ratio",
+      "debt_to_limit",
+      "num_credit_inquiries_6m",
+      "num_defaults_prior",
+      "num_late_payments_30d",
+      "num_late_payments_90d",
+      "num_open_accounts",
+      "oldest_account_age_months",
+      "total_credit_limit",
+      "total_outstanding_debt"
+    ]
+  }
+}

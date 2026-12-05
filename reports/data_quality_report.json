@@ -1,0 +1,80 @@
+{
+  "datasets": {
+    "customers": {
+      "rows": 5000,
+      "columns": 20,
+      "duplicate_rows": 0,
+      "missing_values": 0
+    },
+    "credit_history": {
+      "rows": 5000,
+      "columns": 14,
+      "duplicate_rows": 0,
+      "missing_values": 0,
+      "duplicate_customer_ids": 0
+    },
+    "loan_applications": {
+      "rows": 7500,
+      "columns": 17,
+      "duplicate_rows": 0,
+      "missing_values": 4270,
+      "duplicate_customer_ids": 3596
+    },
+    "transactions": {
+      "rows": 40079,
+      "columns": 8,
+      "duplicate_rows": 0,
+      "missing_values": 0,
+      "duplicate_customer_ids": 35079
+    }
+  },
+  "referential_integrity": {
+    "credit_history": {
+      "orphan_customer_ids": 0
+    },
+    "loan_applications": {
+      "orphan_customer_ids": 0
+    },
+    "transactions": {
+      "orphan_customer_ids": 0
+    }
+  },
+  "status": "PASS",
+  "warnings": [
+    "The bureau snapshot is after every application date; bureau fields are unavailable under the temporal leakage safeguard.",
+    "Repeated customer_id values in loan_applications and transactions are expected one-to-many relationships, not duplicate primary keys."
+  ],
+  "decisions": [
+    "loan_default is null for non-disbursed applications by design; these rows are retained and excluded only from supervised target training.",
+    "decision_date is null for Under Review applications by design; these rows are retained."
+  ],
+  "checks": {
+    "customers_unique": true,
+    "credit_customer_unique": true,
+    "loan_target_matches_disbursed": true,
+    "credit_score_range": true,
+    "utilization_range": true,
+    "decision_after_application": true
+  },
+  "missingness_interpretation": {
+    "loan_applications_missing_values": 4270,
+    "loan_default_null_rows": 4097,
+    "loan_default_null_is_legitimate": true,
+    "decision_date_null_rows": 173,
+    "decision_date_null_is_legitimate": true
+  },
+  "grain_and_coverage": {
+    "customers": "one row per customer",
+    "credit_history": "one row per customer; one snapshot date",
+    "loan_applications": "one row per application; repeated customer_id is expected one-to-many grain",
+    "transactions": "many rows per customer; aggregated to application_id after transaction_date cutoff",
+    "application_date_min": "2022-07-01",
+    "application_date_max": "2024-06-29",
+    "bureau_snapshot_dates": [
+      "2024-06-30"
+    ],
+    "bureau_snapshot_safe_for_application_rows": 0,
+    "transactions_date_min": "2024-01-01",
+    "transactions_date_max": "2024-06-29"
+  }
+}
